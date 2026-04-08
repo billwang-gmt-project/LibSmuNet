@@ -1,0 +1,9 @@
+{
+  "name": "libsmunet",
+  "version-string": "1.0.0",
+  "description": "C++/CLI wrapper for libsmu (ADALM1000 M1K)",
+  "dependencies": [
+    "libsmu",
+    "libusb"
+  ]
+}
